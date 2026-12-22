@@ -88,11 +88,19 @@
       font-weight: 600;
       color: #111827;
     }
+    .language {
+      margin-left: auto;
+      font-size: 15px;
+    }
   </style>
+  <script>
+    // The app opens this address in every language; "?lang=zh" is how the English page links back.
+    if (!location.search.includes("lang=zh") && !/^zh/i.test(navigator.language)) location.replace("en/");
+  </script>
 </head>
 <body>
   <main>
-    <div class="brand"><img src="icon.png" alt=""><span>Dotknit</span></div>
+    <div class="brand"><img src="icon.png" alt=""><span>Dotknit</span><a class="language" href="en/">English</a></div>
     <h1>Dotknit 隐私政策</h1>
     <p class="meta">更新日期：2026年12月22日</p>
 
